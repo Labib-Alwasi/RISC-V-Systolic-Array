@@ -39,10 +39,10 @@ module systolic_array #(
     //
 );
     //declare wire logic
-    logic [DATA_WIDTH-1:0] a_wire [N][N]; //input matrix wire
-    logic [DATA_WIDTH-1:0] b_wire [N][N]; //input weights wire
-    logic [ACCUM_WIDTH -1:0] c_wire [N][N]; //output matrix wire for verification purposes
-    logic [ACCUM_WIDTH -1:0] d_wire [N][N]; //partial sum being passed down.
+    logic [DATA_WIDTH-1:0] a_wire [N][N+1]; //input matrix wire
+    logic [DATA_WIDTH-1:0] b_wire [N+1][N]; //input weights wire
+    logic [ACCUM_WIDTH -1:0] c_wire [N][N+1]; //output matrix wire for verification purposes
+    logic [ACCUM_WIDTH -1:0] d_wire [N+1][N]; //partial sum being passed down.
 
     genvar rows, cols;
     generate
