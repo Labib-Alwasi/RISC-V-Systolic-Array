@@ -27,6 +27,7 @@ module pe_dataflow #(
     input  logic clk,
     input  logic rst_n,
     input  logic load_weight,
+    input  logic clear_acc,
     
     // Data Inputs
     input  logic [DATA_WIDTH-1:0]  matrix_B_in,
@@ -59,7 +60,7 @@ module pe_dataflow #(
     assign product = matrix_A_in * local_data;
     assign mac_result = ACCUM_WIDTH'(product) + carry_in;
     
-    assign sum_out = product + carry_in;
+//    assign sum_out = product + carry_in;
     //flip flop always block
     always_ff @(posedge clk or negedge rst_n) begin
         if (!rst_n) begin
@@ -72,11 +73,17 @@ module pe_dataflow #(
             if (load_weight) begin
                 local_data <= matrix_B_in;
             end
-            matrix_B_out <= matrix_B_in;
+
             
             // Step the data forward by one PE
             matrix_A_out <= matrix_A_in;
-            sum_out      <= mac_value_accum;
+            matrix_B_out <= matrix_B_in;
+//          sum_out      <= mac_value_accum;
+            
+            if (clear_acc || load_weight)
+                sum_out <= '0;
+            else
+                sum_out <= mac_result;
         end
     end
 endmodule
