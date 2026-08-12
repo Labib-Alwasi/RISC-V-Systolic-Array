@@ -1,0 +1,18 @@
+Time resolution is 1 ps
+Sending Weight Matrix (row by row)
+All weights sent
+
+Sending Activation Matrix (identity)
+All activations sent
+
+Waiting for results
+
+Actual output:
+beat 0: tdata = 0, 0, 0, 0  |  tlast = 0
+beat 1: tdata = 5, 14, x, x  |  tlast = 0
+beat 2: tdata = 5, 6, 15, x  |  tlast = 0
+beat 3: tdata = 5, 6, 7, 16  |  tlast = 1
+
+=== Simulation Complete ===
+
+$finish called at time : 265 ns : File "C:/Users/labib/MM_Project_AXI/MM_Project_AXI.srcs/sources_1/new/tb.sv" Line 134

@@ -1,0 +1,25 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Sun Aug  9 00:19:00 2026
+# Process ID         : 28544
+# Current directory  : C:/Users/labib/MM_Project_AXI/MM_Project_AXI.srcs/utils_1/imports/synth_1
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent21044 C:\Users\labib\MM_Project_AXI\MM_Project_AXI.srcs\utils_1\imports\synth_1\tb_axis.dcp
+# Log file           : C:/Users/labib/MM_Project_AXI/MM_Project_AXI.srcs/utils_1/imports/synth_1/vivado.log
+# Journal file       : C:/Users/labib/MM_Project_AXI/MM_Project_AXI.srcs/utils_1/imports/synth_1\vivado.jou
+# Running On         : Labib_Alwasi
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i7-13700K
+# CPU Frequency      : 3418 MHz
+# CPU Physical cores : 16
+# CPU Logical cores  : 24
+# Host memory        : 34124 MB
+# Swap memory        : 3892 MB
+# Total Virtual      : 38017 MB
+# Available Virtual  : 12521 MB
+#-----------------------------------------------------------
+start_gui
+open_checkpoint C:/Users/labib/MM_Project_AXI/MM_Project_AXI.srcs/utils_1/imports/synth_1/tb_axis.dcp

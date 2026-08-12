@@ -1,0 +1,70 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"1.25",
+   "Default View_TopLeft":"1862,182",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:21.0
+#  -string -flagsOSRD
+preplace port DDR -pg 1 -lvl 15 -x 5110 -y 460 -defaultsOSRD
+preplace port FIXED_IO -pg 1 -lvl 15 -x 5110 -y 570 -defaultsOSRD
+preplace inst microblaze_riscv_0 -pg 1 -lvl 4 -x 1370 -y 680 -defaultsOSRD
+preplace inst axi_dma_1 -pg 1 -lvl 6 -x 2200 -y 560 -defaultsOSRD
+preplace inst axi_dma_3 -pg 1 -lvl 11 -x 4050 -y 710 -defaultsOSRD
+preplace inst rst_clk_wiz_100M -pg 1 -lvl 2 -x 130 -y 740 -defaultsOSRD
+preplace inst smartconnect_0 -pg 1 -lvl 12 -x 4400 -y 690 -defaultsOSRD
+preplace inst microblaze_riscv_0_local_memory -pg 1 -lvl 5 -x 1820 -y 650 -defaultsOSRD
+preplace inst axi_smc -pg 1 -lvl 5 -x 1820 -y 410 -defaultsOSRD
+preplace inst axis_dwidth_converter_0 -pg 1 -lvl 10 -x 3712 -y 740 -defaultsOSRD
+preplace inst axis_switch_0 -pg 1 -lvl 7 -x 2590 -y 470 -defaultsOSRD
+preplace inst axis_register_slice_0 -pg 1 -lvl 8 -x 2910 -y 330 -defaultsOSRD
+preplace inst axis_register_slice_1 -pg 1 -lvl 8 -x 2910 -y 550 -defaultsOSRD
+preplace inst mdm_riscv_0 -pg 1 -lvl 3 -x 520 -y 650 -defaultsOSRD
+preplace inst axi_bram_ctrl_0 -pg 1 -lvl 13 -x 4690 -y 710 -defaultsOSRD
+preplace inst blk_mem_gen_0 -pg 1 -lvl 14 -x 4960 -y 710 -defaultsOSRD
+preplace inst processing_system7_0 -pg 1 -lvl 1 -x -290 -y 650 -defaultsOSRD
+preplace inst axi_uartlite_0 -pg 1 -lvl 2 -x 130 -y 410 -defaultsOSRD
+preplace inst Systolic_array_0 -pg 1 -lvl 9 -x 3270 -y 760 -defaultsOSRD
+preplace netloc axi_uartlite_0_tx 1 1 2 N 610 300
+preplace netloc mdm_riscv_0_Debug_SYS_Rst 1 1 3 -40 640 340J 730 670
+preplace netloc microblaze_riscv_0_Clk 1 0 13 -500 470 -60 630 360 740 1100 590 1660 560 2010 430 2440 600 2770 660 3130 660 3582 660 3860 600 4260 590 4540J
+preplace netloc processing_system7_0_FCLK_RESET0_N 1 1 1 -50 720n
+preplace netloc processing_system7_0_UART1_TX 1 1 2 N 590 310
+preplace netloc rst_clk_wiz_100M_bus_struct_reset 1 2 3 310 770 NJ 770 1680
+preplace netloc rst_clk_wiz_100M_mb_reset 1 2 2 320 750 1110J
+preplace netloc rst_clk_wiz_100M_peripheral_aresetn 1 1 12 -40 500 330 500 NJ 500 1670 520 2020 440 2410 610 2780 670 3100 670 3602 650 3870 610 4240 580 4550J
+preplace netloc Systolic_array_0_m_axis_result 1 9 1 3592 720n
+preplace netloc axi_bram_ctrl_0_BRAM_PORTA 1 13 1 N 700
+preplace netloc axi_bram_ctrl_0_BRAM_PORTB 1 13 1 N 720
+preplace netloc axi_dma_1_M_AXIS_MM2S 1 6 1 2430 420n
+preplace netloc axi_dma_1_M_AXI_MM2S 1 6 6 2370 630 N 630 3020J 580 NJ 580 NJ 580 4220J
+preplace netloc axi_dma_3_M_AXI_S2MM 1 11 1 N 690
+preplace netloc axi_smc_M00_AXI 1 1 5 -40 300 N 300 N 300 N 300 1960
+preplace netloc axi_smc_M01_AXI 1 5 1 1980 380n
+preplace netloc axi_smc_M02_AXI 1 5 2 N 400 2450
+preplace netloc axi_smc_M03_AXI 1 5 6 N 420 2420 640 N 640 NJ 640 NJ 640 3830
+preplace netloc axi_smc_M04_AXI 1 2 4 370 530 NJ 530 N 530 1960
+preplace netloc axi_smc_M05_AXI 1 5 7 1970 450 2380 650 N 650 3130J 590 NJ 590 NJ 590 4250
+preplace netloc axis_dwidth_converter_0_M_AXIS 1 10 1 3880 690n
+preplace netloc axis_register_slice_0_M_AXIS 1 8 1 3120 330n
+preplace netloc axis_register_slice_1_M_AXIS 1 8 1 3110 550n
+preplace netloc axis_switch_0_M00_AXIS 1 7 1 2730 310n
+preplace netloc axis_switch_0_M01_AXIS 1 7 1 2730 480n
+preplace netloc mdm_riscv_0_MBDEBUG_0 1 3 1 1110 630n
+preplace netloc microblaze_riscv_0_M_AXI_DP 1 4 1 1630 380n
+preplace netloc microblaze_riscv_0_dlmb_1 1 4 1 1640 620n
+preplace netloc microblaze_riscv_0_ilmb_1 1 4 1 1670 640n
+preplace netloc processing_system7_0_DDR 1 1 14 -40J 540 NJ 540 NJ 540 N 540 2030 460 2400 590 2790 460 NJ 460 NJ 460 NJ 460 NJ 460 NJ 460 NJ 460 NJ
+preplace netloc processing_system7_0_FIXED_IO 1 1 14 NJ 550 NJ 550 NJ 550 N 550 1970 470 2390 580 2800 470 NJ 470 NJ 470 NJ 470 NJ 470 NJ 470 NJ 470 5090J
+preplace netloc smartconnect_0_M00_AXI 1 12 1 N 690
+levelinfo -pg 1 -520 -290 130 520 1370 1820 2200 2590 2910 3270 3712 4050 4400 4690 4960 5110
+pagesize -pg 1 -db -bbox -sgen -520 0 5290 1550
+"
+}
+{
+   "da_axi4_cnt":"33",
+   "da_board_cnt":"14",
+   "da_bram_cntlr_cnt":"2",
+   "da_clkrst_cnt":"24",
+   "da_microblaze_riscv_cnt":"1",
+   "da_ps7_cnt":"9"
+}
