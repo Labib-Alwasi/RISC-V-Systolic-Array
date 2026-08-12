@@ -1,0 +1,5 @@
+{
+    "vitis.build.application –PlatformBuildDependency": "always",
+    "clangd.fallbackFlags": [],
+    "TCFAdapter.steppingGranularity": "instruction"
+}

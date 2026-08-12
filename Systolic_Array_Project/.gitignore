@@ -1,0 +1,53 @@
+# Ignore build output directory
+/build
+/export
+
+# Ignore object files and dependent files
+.o
+.d
+
+#Ignore logs folder and log files
+/logs
+.log
+
+#Ignore lock files
+.lock
+
+.bin
+.pdi
+.vitisWorkspace.json
+
+_ide/logs
+_ide/.wsdata
+
+# Vitis/Vivado generated files
+*.log
+*.jou
+*.str
+*.elf
+*.o
+*.obj
+*.d
+*.a
+*.so
+*.exe
+
+# Vitis project build artifacts
+**/build/
+**/bsp/
+**/gen_bsp/
+**/CMakeFiles/
+**/.Xil/
+**/.ipcache/
+**/.run/
+**/hw/
+**/impl/
+
+# Platform BSP
+**/platform/**/bsp/
+**/platform/**/build/
+**/standalone_microblaze_riscv_0/bsp/
+
+# Windows
+Thumbs.db
+desktop.ini
