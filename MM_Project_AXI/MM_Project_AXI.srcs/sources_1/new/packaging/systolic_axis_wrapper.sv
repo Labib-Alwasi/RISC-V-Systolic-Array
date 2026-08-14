@@ -1,25 +1,5 @@
 `timescale 1ns / 1ps
 //////////////////////////////////////////////////////////////////////////////////
-// Module Name: systolic_axis_wrapper
-//
-// UPDATED to match the redesigned systolic_array, which now captures a
-// SEPARATE result row per activation column automatically (N cycles
-// after that column is accepted), instead of one shared result vector
-// captured once. Changes here:
-//   1. core no longer has result_valid_in/results_ready -- those drove
-//      the old single-shot capture, which is gone. Instead, core has a
-//      new output_sel input selecting which captured row to present.
-//   2. S_DRAIN_PULSE/S_DRAIN_WAIT are replaced with a simple N-cycle
-//      wait (S_DRAIN_LATENCY) after the LAST activation column is
-//      accepted -- this is exactly the pipeline depth, guaranteeing
-//      that column's result has actually landed in result_matrix
-//      before draining begins. Draining without this wait would read
-//      out a not-yet-captured (stale/zero) last row.
-//   3. S_DRAIN_STREAM now drives output_sel = out_cnt, so each beat
-//      streams a genuinely different captured row instead of the same
-//      static result_out[] every time.
-//////////////////////////////////////////////////////////////////////////////////
-//////////////////////////////////////////////////////////////////////////////////
 // Create Date: 03.07.2026 00:27:37
 // Design Name: Systolic Array 
 // Module Name: systolic_axis_wrapper
