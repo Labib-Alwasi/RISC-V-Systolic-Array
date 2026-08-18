@@ -71,4 +71,6 @@ The following matrix represents the expected test results as reflected in the so
 | **R4** | 426 | 484 | 542 | 600 |
 
 *Table 2.2: Hardware Test Results*
-Harware acceleration of ~3.4 achieved over software baseline. There is clearly an issue regarding how the results are captured in RTL, most likely up to date possible culprit being the capture mid accumulation at time of call instead of waiting for the matrix multiplication to finish 
+Harware acceleration of ~3.4 achieved over software baseline. 
+
+There is clearly an issue regarding how the results are captured in RTL, most likely up to date possible culprit being the capture mid accumulation at time of call instead of waiting for the matrix multiplication to finish 
