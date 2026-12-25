@@ -3,7 +3,7 @@
 **Dublin City University — School of Electronic Engineering**
 **Masters in Engineering — EEN1095, August 2026**
 
-**Student:** Labib Alwasi (A00096469) — labib.alwasi2@mail.dcu.ie
+**Student:** Labib Alwasi — labib.alwasi2@mail.dcu.ie
 
 **Primary Supervisor:** Dr. Xiaojun Wang — xiaojun.wang@dcu.ie
 
